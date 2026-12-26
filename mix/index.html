@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mix | deiner</title>
+<meta name="description" content="Shane Levi, Alex Nelson. 11.2026 - 1.2027.">
+<meta property="og:title" content="mix | deiner">
+<meta property="og:description" content="Shane Levi, Alex Nelson. 11.2026 - 1.2027.">
+<meta property="og:image" content="https://deiner.info/images/mix/mix-152-1400.jpg">
+<link rel="icon" href="data:,">
+<style>
+[hidden]{display:none!important}
+body{margin:0;background:#fff}
+a{color:#000}a:hover{color:#000}
+button:focus-visible,a:focus-visible{outline:3px solid #000;outline-offset:-3px}
+button:disabled{opacity:.25;cursor:default!important}
+.show-title{top:9%;height:48vh}.one{display:block}.two{display:none}
+@media(max-width:640px){.show-title{height:34vh}.one{display:none}.two{display:block}.two+.two{margin-top:12px}.wide{display:none!important}}
+@media(max-width:1100px){.bar{flex-wrap:wrap;min-height:60px!important;row-gap:0!important}.caption{order:-1;flex:1 0 100%!important;min-height:54px;padding-top:12px}}
+@media(max-width:760px){.shows{flex:1 0 100%;justify-content:space-between}.bar{padding-bottom:6px!important}}
+@media(max-width:640px){.show-title{top:10%}}
+@media(max-aspect-ratio:1/1){.hero{object-position:0 50%!important}}
+.scrub:has(input:focus-visible){outline:3px solid #000;outline-offset:2px}
+.scrub input{-webkit-appearance:none;appearance:none}.scrub input::-webkit-slider-thumb{-webkit-appearance:none;width:2px;height:44px}.scrub input::-moz-range-thumb{width:2px;height:44px;border:0}
+@media(max-width:1100px){.player{order:-1;flex:1 0 100%!important}}
+.soon{height:62%}.soon1{display:block;height:100%}.soon2{display:none}
+@media(max-aspect-ratio:1/1){.soon{height:64%}.soon1{display:none}.soon2{display:block;height:calc(50% - 8px)}.soon2+.soon2{margin-top:16px}}
+@media(max-width:360px){.shows{font-size:13px}}
+</style>
+</head>
+<body>
+<div style="height: 100vh; height: 100dvh; min-height: 480px; display: flex; flex-direction: column; background: #ffffff; color: #000000; font-family: Helvetica, 'Helvetica Neue', Arial, sans-serif; font-weight: 700">
+<main style="position: relative; flex: 1 1 0; min-height: 0; overflow: hidden">
+<section data-view="opening" style="position: absolute; inset: 0; background: #000000; color: #ffffff">
+<img class="hero" src="../images/mix/mix-152.jpg" srcset="../images/mix/mix-152-1400.jpg 1400w, ../images/mix/mix-152.jpg 2400w" sizes="(max-aspect-ratio: 1/1) 160vh, 100vw" fetchpriority="high" alt="Soft shapes and colours seen through the fabric covering a window" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<h1 class="show-title" aria-label="mix" style="position: absolute; left: clamp(24px, 4vw, 56px); right: clamp(24px, 4vw, 56px); margin: 0"><svg viewBox="6.00 -74.50 164.20 74.50" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible"><path d="M82.4 0V-38.2C82.4 -48.7 76 -54.9 65.2 -54.9C58.4 -54.9 53.6 -52.5 49.4 -46.9C46.8 -52 41.4 -54.9 34.7 -54.9C28.5 -54.9 24.5 -52.8 19.9 -47.3V-54H6V0H20V-32.4C20 -39 23.6 -43 29.6 -43C34.3 -43 37.2 -40.3 37.2 -36V0H51.2V-32.4C51.2 -39 54.8 -43 60.8 -43C65.5 -43 68.4 -40.3 68.4 -36V0ZM109.6 0V-54H95.6V0ZM109.8 -60.5V-74.5H95.8V-60.5ZM170.2 0 152.2 -27.2 169.8 -54H153L144.3 -37.7L135.5 -54H118.7L136.3 -27.2L118.3 0H135.1L144.3 -16.8L153.4 0Z" fill="transparent" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" vector-effect="non-scaling-stroke"></path></svg></h1>
+<div class="credits" style="position: absolute; left: clamp(24px, 4vw, 56px); right: clamp(24px, 4vw, 56px); bottom: clamp(24px, 4vw, 48px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 48px; font-size: clamp(22px, 2.6vw, 34px); line-height: 1.15">
+<p style="margin: 0; font-weight: 400">Shane Levi<br>Alex Nelson</p>
+<p style="margin: 0">11.2026 - 1.2027</p>
+</div>
+<button type="button" data-go="1" aria-label="Start the slideshow" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; cursor: e-resize"></button>
+</section>
+<section data-view="slide" hidden style="position: absolute; inset: 0">
+<img data-image alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<button type="button" data-go="-1" aria-label="Previous image" tabindex="-1" style="position: absolute; left: 0; top: 0; width: 50%; height: 100%; border: 0; background: transparent; cursor: w-resize"></button>
+<button type="button" data-go="1" aria-label="Next image" tabindex="-1" style="position: absolute; right: 0; top: 0; width: 50%; height: 100%; border: 0; background: transparent; cursor: e-resize"></button>
+</section>
+<article data-view="text" hidden style="position: absolute; inset: 0; box-sizing: border-box; padding: 0 clamp(24px, 4vw, 56px); display: flex; align-items: center">
+<!-- The essay goes here when it is ready, laid out as in Exhibition6. -->
+<h1 class="soon" aria-label="FORTHCOMING" style="width: 100%; margin: 0"><span class="soon1"><svg viewBox="7.40 -74.10 741.40 75.30" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible"><path d="M58.6 -60.4V-72.9H7.4V0H22.4V-31.4H54.3V-43.9H22.4V-60.4ZM135.3 -36C135.3 -58 121.4 -74.1 100.1 -74.1C78.7 -74.1 65.1 -57.4 65.1 -36.5C65.1 -14.7 78.8 1.2 100.2 1.2C121.4 1.2 135.3 -14.7 135.3 -36ZM120.3 -36.1C120.3 -21.2 112.2 -11.6 100.2 -11.6C88.1 -11.6 80.1 -21.2 80.1 -36.5C80.1 -51.2 88.1 -61.3 100.2 -61.3C112.5 -61.3 120.3 -51.3 120.3 -36.1ZM206.6 0V-2.7C204.3 -4 203.4 -5.5 203.4 -8.7C203 -30.2 202.6 -31.2 193.3 -35.2C201.5 -38.4 205.6 -44.3 205.6 -53.2C205.6 -64.5 198.9 -72.9 186 -72.9H146.9V0H161.9V-28.9H179.1C185.6 -28.9 188.4 -26.3 188.4 -20.2L188.2 -12.5C188.2 -5.7 188.6 -3.5 190.5 0ZM190.6 -51.1C190.6 -44.6 188.5 -41.4 180 -41.4H161.9V-60.4H180C188.2 -60.4 190.6 -57.4 190.6 -51.1ZM270.9 -60.4V-72.9H212.5V-60.4H234.6V0H249.6V-60.4ZM337.9 0V-72.9H322.9V-45.6H294V-72.9H279V0H294V-33.1H322.9V0ZM412.9 -24.9H398.3C397.4 -15.6 391.5 -11.4 382.2 -11.4C370.6 -11.4 363.8 -20.3 363.8 -36.2C363.8 -52.3 370.9 -61.3 382.7 -61.3C390.8 -61.3 396.1 -57.6 398.3 -48.2H412.6C411.3 -65 398.6 -74.1 382.2 -74.1C361.6 -74.1 348.8 -60 348.8 -36.4C348.8 -13 361.5 1.2 381.8 1.2C399.9 1.2 412 -8.2 412.9 -24.9ZM490.8 -36C490.8 -58 476.9 -74.1 455.6 -74.1C434.2 -74.1 420.6 -57.4 420.6 -36.5C420.6 -14.7 434.3 1.2 455.7 1.2C476.9 1.2 490.8 -14.7 490.8 -36ZM475.8 -36.1C475.8 -21.2 467.7 -11.6 455.7 -11.6C443.6 -11.6 435.6 -21.2 435.6 -36.5C435.6 -51.2 443.6 -61.3 455.7 -61.3C468 -61.3 475.8 -51.3 475.8 -36.1ZM572 0V-72.9H549.4L536.6 -14.9L523.4 -72.9H501V0H516V-56.8L529.1 0H544.1L557 -56.8V0ZM599 0V-72.9H584V0ZM671.6 0V-72.9H656.6V-23.3L627.7 -72.9H612.3V0H627.3V-50.4L656.6 0ZM748.8 0V-39.2H719.6V-26.7H736.2C735.2 -17.6 726.6 -11.6 717.7 -11.6C705.6 -11.6 696.9 -21.7 696.9 -36.7C696.9 -52.4 704.6 -61.3 717.3 -61.3C725.5 -61.3 731.8 -58.1 734.7 -49.6H748.8C747 -64.6 734.8 -74.1 717.2 -74.1C696.2 -74.1 681.9 -59.2 681.9 -36.5C681.9 -14.4 696.3 1.2 716 1.2C725.8 1.2 732.4 -2.3 738 -10L739.8 0Z" fill="transparent" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" vector-effect="non-scaling-stroke"></path></svg></span><span class="soon2"><svg viewBox="7.40 -74.10 330.50 75.30" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible"><path d="M58.6 -60.4V-72.9H7.4V0H22.4V-31.4H54.3V-43.9H22.4V-60.4ZM135.3 -36C135.3 -58 121.4 -74.1 100.1 -74.1C78.7 -74.1 65.1 -57.4 65.1 -36.5C65.1 -14.7 78.8 1.2 100.2 1.2C121.4 1.2 135.3 -14.7 135.3 -36ZM120.3 -36.1C120.3 -21.2 112.2 -11.6 100.2 -11.6C88.1 -11.6 80.1 -21.2 80.1 -36.5C80.1 -51.2 88.1 -61.3 100.2 -61.3C112.5 -61.3 120.3 -51.3 120.3 -36.1ZM206.6 0V-2.7C204.3 -4 203.4 -5.5 203.4 -8.7C203 -30.2 202.6 -31.2 193.3 -35.2C201.5 -38.4 205.6 -44.3 205.6 -53.2C205.6 -64.5 198.9 -72.9 186 -72.9H146.9V0H161.9V-28.9H179.1C185.6 -28.9 188.4 -26.3 188.4 -20.2L188.2 -12.5C188.2 -5.7 188.6 -3.5 190.5 0ZM190.6 -51.1C190.6 -44.6 188.5 -41.4 180 -41.4H161.9V-60.4H180C188.2 -60.4 190.6 -57.4 190.6 -51.1ZM270.9 -60.4V-72.9H212.5V-60.4H234.6V0H249.6V-60.4ZM337.9 0V-72.9H322.9V-45.6H294V-72.9H279V0H294V-33.1H322.9V0Z" fill="transparent" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" vector-effect="non-scaling-stroke"></path></svg></span><span class="soon2"><svg viewBox="4.40 -74.10 400.00 75.30" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true" style="display: block; overflow: visible"><path d="M68.5 -24.9H53.9C53 -15.6 47.1 -11.4 37.8 -11.4C26.2 -11.4 19.4 -20.3 19.4 -36.2C19.4 -52.3 26.5 -61.3 38.3 -61.3C46.4 -61.3 51.7 -57.6 53.9 -48.2H68.2C66.9 -65 54.2 -74.1 37.8 -74.1C17.2 -74.1 4.4 -60 4.4 -36.4C4.4 -13 17.1 1.2 37.4 1.2C55.5 1.2 67.6 -8.2 68.5 -24.9ZM146.4 -36C146.4 -58 132.5 -74.1 111.2 -74.1C89.8 -74.1 76.2 -57.4 76.2 -36.5C76.2 -14.7 89.9 1.2 111.3 1.2C132.5 1.2 146.4 -14.7 146.4 -36ZM131.4 -36.1C131.4 -21.2 123.3 -11.6 111.3 -11.6C99.2 -11.6 91.2 -21.2 91.2 -36.5C91.2 -51.2 99.2 -61.3 111.3 -61.3C123.6 -61.3 131.4 -51.3 131.4 -36.1ZM227.6 0V-72.9H205L192.2 -14.9L179 -72.9H156.6V0H171.6V-56.8L184.7 0H199.7L212.6 -56.8V0ZM254.6 0V-72.9H239.6V0ZM327.2 0V-72.9H312.2V-23.3L283.3 -72.9H267.9V0H282.9V-50.4L312.2 0ZM404.4 0V-39.2H375.2V-26.7H391.8C390.8 -17.6 382.2 -11.6 373.3 -11.6C361.2 -11.6 352.5 -21.7 352.5 -36.7C352.5 -52.4 360.2 -61.3 372.9 -61.3C381.1 -61.3 387.4 -58.1 390.3 -49.6H404.4C402.6 -64.6 390.4 -74.1 372.8 -74.1C351.8 -74.1 337.5 -59.2 337.5 -36.5C337.5 -14.4 351.9 1.2 371.6 1.2C381.4 1.2 388 -2.3 393.6 -10L395.4 0Z" fill="transparent" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" vector-effect="non-scaling-stroke"></path></svg></span></h1>
+</article>
+<section data-view="artists" hidden style="position: absolute; inset: 0; overflow-y: auto; box-sizing: border-box; padding: clamp(40px, 6vw, 88px) clamp(24px, 4vw, 56px)">
+<h1 style="margin: 0 0 32px; font-size: 20px">Artists</h1>
+<section style="border-top: 4px solid #000000; padding: 24px 0 56px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 16px 48px">
+<h2 style="margin: 0; flex: 1 1 300px; font-size: clamp(32px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.02em; font-weight: 400">Shane Levi</h2>
+<!-- Short bio goes here, above the link, when it is ready. -->
+<p style="margin: 0; flex: 1.2 1 300px; min-width: 0; font-size: 18px; line-height: 1.5; overflow-wrap: anywhere"><a href="https://www.instagram.com/shane.levi/?hl=en" target="_blank" rel="noopener" style="display: inline-block; padding: 8px 0">instagram.com/shane.levi</a></p>
+</section>
+<section style="border-top: 4px solid #000000; padding: 24px 0 56px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 16px 48px">
+<h2 style="margin: 0; flex: 1 1 300px; font-size: clamp(32px, 4.4vw, 56px); line-height: 1; letter-spacing: -0.02em; font-weight: 400">Alex Nelson</h2>
+<!-- Short bio goes here, above the link, when it is ready. -->
+<p style="margin: 0; flex: 1.2 1 300px; min-width: 0; font-size: 18px; line-height: 1.5; overflow-wrap: anywhere"><a href="https://alexmvnelson.com/" target="_blank" rel="noopener" style="display: inline-block; padding: 8px 0">alexmvnelson.com</a></p>
+</section>
+</section>
+</main>
+<nav class="bar" aria-label="Exhibition" style="flex: none; min-height: 76px; box-sizing: border-box; padding: 0 clamp(12px, 4vw, 56px); display: flex; align-items: center; justify-content: space-between; gap: clamp(8px, 3vw, 40px); background: #ffffff; font-size: 16px">
+<button type="button" data-text style="border: 0; background: transparent; color: #000000; font: inherit; padding: 0; cursor: pointer; min-height: 44px; min-width: 44px; text-align: left">TEXT</button>
+<div class="caption" data-caption hidden style="flex: 1 1 0; min-width: 0; font-size: 14px; line-height: 18px; font-weight: 400"></div>
+<div class="player" data-player hidden role="group" style="flex: 2 1 0; min-width: 0; display: flex; align-items: center; gap: 12px; white-space: nowrap">
+<span class="sound-name" data-sound-name></span>
+<button type="button" data-play style="flex: none; border: 0; background: transparent; color: #000000; padding: 0; cursor: pointer; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg data-icon-pause width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" style="display: none"><path d="M1 0H7V20H1ZM11 0H17V20H11Z" fill="currentColor"></path></svg><svg data-icon-play width="18" height="20" viewBox="0 0 18 20" aria-hidden="true" style="display: block"><path d="M1 0L18 10L1 20Z" fill="currentColor"></path></svg></button>
+<span class="scrub" style="position: relative; flex: 1 1 0; min-width: 60px; height: 44px; display: flex; align-items: center"><svg width="100%" height="14" aria-hidden="true" style="display: block; box-sizing: border-box; border: 2px solid #000000"><rect data-fill x="0" y="0" height="14" width="0" fill="#000000"></rect></svg><input data-scrub type="range" min="0" step="1" value="0" aria-label="Position in the recording" style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer"></span>
+<span class="sound-clock" data-clock style="min-width: 94px; text-align: right; font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums"></span>
+</div>
+<span class="wide" data-title style="flex: 1 1 0">mix</span>
+<span style="display: flex; align-items: center; gap: 4px"><button type="button" data-go="-1" data-back aria-label="Previous image" style="border: 0; background: transparent; color: #000000; font: inherit; padding: 0; cursor: pointer; min-height: 44px; min-width: 44px"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" style="display: block; margin: 0 auto"><path d="M21 8H2M9 1L2 8L9 15" fill="none" stroke="currentColor" stroke-width="2.5"></path></svg></button><span data-place aria-live="polite" style="min-width: 64px; text-align: center; font-variant-numeric: tabular-nums">Start</span><button type="button" data-go="1" data-forward aria-label="Next image" style="border: 0; background: transparent; color: #000000; font: inherit; padding: 0; cursor: pointer; min-height: 44px; min-width: 44px"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" style="display: block; margin: 0 auto"><path d="M1 8H20M13 1L20 8L13 15" fill="none" stroke="currentColor" stroke-width="2.5"></path></svg></button></span>
+<span class="shows" style="display: flex; align-items: center; gap: clamp(8px, 2.4vw, 32px)">
+<a href="../" style="min-height: 44px; display: flex; align-items: center; text-decoration: none">HOME</a>
+<a href="../sound-affects/" aria-label="Previous exhibition, 6" style="min-height: 44px; display: flex; align-items: center; text-decoration: none; gap: 8px; white-space: nowrap"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" style="display: block"><path d="M21 8H2M9 1L2 8L9 15" fill="none" stroke="currentColor" stroke-width="2.5"></path></svg>EXHIBITION 6</a>
+</span>
+</nav>
+</div>
+<script type="application/json" id="show">
+{
+"slides": [
+{"src": "../images/mix/mix-161.jpg", "alt": "Old wooden door with a glass pane lettered levi, nelson and mix", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-160.jpg", "alt": "Close view of the lettering levi, nelson and mix on the glass of a wooden door", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-145.jpg", "alt": "Bay of a room with two covered windows, a framed photograph on a tall white panel, two tall wooden speakers and a record player on a low shelf", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-143.jpg", "alt": "The same bay of windows, photograph, speakers and record player, with blue and red cushions on the floor", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-148.jpg", "alt": "Framed photograph of bare feet pressed against draped pale fabric", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-119.jpg", "alt": "Room with a record player and records by a covered window, a tall wooden speaker and a framed photograph above a built-in cabinet", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-126.jpg", "alt": "Clear record on a blue turntable below a covered window, beside a print of a black record with coloured smiley faces", "caption": ["Shane Levi"]},
+{"src": "../images/mix/mix-137.jpg", "alt": "Clear record turning on a blue turntable with its lid raised, beside a print of a black record", "caption": ["Shane Levi"]},
+{"src": "../images/mix/mix-136.jpg", "alt": "Close view of the clear record turning, its white label marked with small green, yellow, red and blue faces", "caption": ["Shane Levi"]},
+{"src": "../images/mix/mix-156.jpg", "alt": "Front of the record sleeve: a print of a black record laid over an old album cover of a sunset, a skyline and a car in water", "caption": ["Shane Levi"], "sound": "sideA"},
+{"src": "../images/mix/mix-157.jpg", "alt": "Back of the record sleeve: a sheet lettered mix, with four smiley faces and the names of bands around its edge, laid over an old album cover", "caption": ["Shane Levi"], "sound": "sideB"},
+{"src": "../images/mix/mix-127.jpg", "alt": "Clear record on a blue turntable, beside a white sleeve lettered mix and ringed with the names of bands", "caption": ["Shane Levi"]},
+{"src": "../images/mix/mix-152.jpg", "alt": "Soft shapes and colours seen through the fabric covering a window", "caption": ["Installation view"]},
+{"src": "../images/mix/mix-115.jpg", "alt": "Framed photograph hanging on a white wall between a panelled door and a corner", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-116.jpg", "alt": "Framed photograph of a pale panelled facade with windows, seen through hanging plastic sheeting", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-117.jpg", "alt": "Closer view of the framed photograph of a facade behind plastic sheeting, with greenery at lower left", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-108.jpg", "alt": "Framed photograph hanging over the glass doors of a built-in cabinet, between two doors", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-110.jpg", "alt": "Built-in cabinet with a framed photograph hanging over its upper doors and four closed drawers below", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-112.jpg", "alt": "Framed photograph of a room sealed in plastic sheeting and blue tape, with a blurred figure behind it", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-111.jpg", "alt": "Closer view of the framed photograph of plastic sheeting, blue tape, a small box and a wooden handle", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-090.jpg", "alt": "Two open cabinet drawers holding three photographs", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-087.jpg", "alt": "Open drawer holding a black and white photograph of a reclining woman", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-101.jpg", "alt": "Black and white photograph of a woman in a dark top and houndstooth shorts, lying in a wooden drawer", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-089.jpg", "alt": "Open drawer holding a black and white photograph and a red and black photograph", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-100.jpg", "alt": "Photograph of a house silhouetted against a red sky, and one of men looking up into an open ceiling", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-091.jpg", "alt": "Open lower drawer holding a print of a half-demolished house and a photograph of tyre marks", "caption": ["Installation view", "Alex Nelson"]},
+{"src": "../images/mix/mix-098.jpg", "alt": "Print in black and pink of a house with its front wall torn away", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-099.jpg", "alt": "Black and white photograph of looping tyre marks on cracked asphalt", "caption": ["Alex Nelson"]},
+{"src": "../images/mix/mix-092.jpg", "alt": "Open bottom drawer holding a colour photograph of a person lying on a bed", "caption": ["Alex Nelson"]}
+],
+"sounds": {
+"sideA": {"name": "SIDE A", "src": "../sound/mix-side-a.m4a", "seconds": 1128},
+"sideB": {"name": "SIDE B", "src": "../sound/mix-side-b.m4a", "seconds": 1248}
+}
+}
+</script>
+<script src="../exhibition.js"></script>
+</body>
+</html>
